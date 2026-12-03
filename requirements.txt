@@ -1,0 +1,7 @@
+numpy
+torch>=2.0
+matplotlib
+opencv-python
+# The extraction scripts additionally require the public CoAlign and OpenCOOD
+# codebases (see README) with the standard PointPillars checkpoints trained on
+# V2X-Sim, OPV2V, and DAIR-V2X using the config files in configs/.
