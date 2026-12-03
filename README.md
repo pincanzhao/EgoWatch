@@ -34,6 +34,7 @@ code/                        extraction code that produced results/ (GPU stage)
   extract_correct_xcorr.py     repair by phase correlation
   extract_dropref.py           ego-removal with the warp target pinned to the ego frame
   extract_pose.py              real SE(2) pose-fault injection
+  extract_posefix.py           SE(2) full-set analysis: localization, de-shift, box-matching repair
   extract_qual.py              qualitative BEV dumps
   run_*.sh                     SLURM job scripts for every experiment
 configs/                     training configs of the frozen checkpoints
