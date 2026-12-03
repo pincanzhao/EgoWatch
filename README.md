@@ -68,6 +68,8 @@ GPU processes each dataset pass in well under an hour.
   title     = {EgoWatch: Anchor-Free Detection and Repair of a Faulty Ego Agent in Collaborative Perception},
   author    = {Zhao, Pincan and Zhang, Xinrui and Tang, Yili},
   booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  address   = {Montr{\'e}al, Canada},
+  month     = {February},
   year      = {2027}
 }
 ```
